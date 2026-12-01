@@ -1,6 +1,6 @@
 # 📡 Signal-Based Prospecting
 
-[![Signal-Based Prospecting](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Signal-Based Prospecting](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ This is a free kit for people who sell to businesses and want to prospect withou
 
 ## 📖 User guide
 
-Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/guia/en/**
 
 ## Before you start
 
@@ -24,7 +24,7 @@ Who does what: 🧠 you in Claude Code · ⚙️ Clay/script · 🤖 agent (Clau
 
 | # | Step | Command | Who |
 |---|-------|---------|------|
-| 1 | Download the kit and open Claude Code in the folder | `git clone https://github.com/linnoff88-dev/prospeccao-por-sinais.git` · `cp -r arckhe-prospeccao-por-sinais/kit ~/minha-prospeccao` · `cd ~/minha-prospeccao` · `claude` | 🧠 |
+| 1 | Download the kit and open Claude Code in the folder | `git clone https://github.com/linnoff88-dev/arckhe-prospeccao-por-sinais.git` · `cp -r arckhe-prospeccao-por-sinais/kit ~/minha-prospeccao` · `cd ~/minha-prospeccao` · `claude` | 🧠 |
 | 2 | Install the Clay plugin (Claude Code ≥ 2.1.91) | `/plugin marketplace add clay-run/agent-plugins` · `/plugin install clay@clay-plugins` · "Run the clay:setup skill" | 🧠 |
 | 3 | Fill in your business context | Edit `contexto/*.md` (template in `contexto/exemplo/`) | 🧠 |
 | 4 | Define the signals | Edit `sinais.yaml` · optional: `npx skills add clay-run/clay-skill-creator --skill customer-signal-generator` | 🧠 + 🤖 |

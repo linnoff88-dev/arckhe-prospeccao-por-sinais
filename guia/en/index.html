@@ -1,36 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Signal-Based Prospecting — B2B prospecting with Claude Code and Clay</title>
 <meta name="description" content="A kit and guide to finding companies based on the right signal: Claude Code orchestrates, Clay provides the data, and you review it. Includes context templates, prompts, sinais.yaml, and an LGPD checklist.">
 <meta property="og:title" content="Signal-Based Prospecting — ARCKHÉ AI">
 <meta property="og:description" content="Reach out only when a company is ready to buy: signal-based B2B prospecting with Claude Code and Clay.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/capa/capa.png">
-<link rel="alter&#110;ate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alter&#110;ate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alter&#110;ate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/arckhe-/capa/capa.png">
+<link rel="alter&#110;ate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/guia/">
+<link rel="alter&#110;ate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/guia/en/">
+<link rel="alter&#110;ate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .btn{background:#FACC15}
-  body.light .step .b{background:#FACC15}
+  body.light pre .k{color:#aa85b1}
+  body.light .btn{background:#6C67BD}
+  body.light .step .b{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -57,7 +58,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:900px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -93,7 +94,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .who{display:inline-block;font-size:.78rem;font-family:Sora;font-weight:600;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.4em;vertical-align:middle}
@@ -102,10 +103,10 @@
   .tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   .note{border-left:3px solid var(--amb);background:var(--bg2);padding:14px 16px;border-radius:0 12px 12px 0;color:var(--txt);font-size:.95rem;margin-top:22px}
-  body.light .note{border-left-color:#EAB308;background:#FEF9C3}
+  body.light .note{border-left-color:#6C67BD;background:#6C67BD}
   .note a,.src a{text-decoration:underline}
-  body.light a{color:#854d0e}
-  body.light .note a, body.light .src a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{color:#6C67BD}
+  body.light .note a, body.light .src a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   .src{font-size:.85rem;color:var(--mut);margin-top:14px}
   .bad{color:#f0918a;font-family:Sora;font-weight:600}
   body.light .bad{color:#a83426}
@@ -131,7 +132,7 @@
     <a class="sec" href="#kit">Kit</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/prospeccao-por-sinais" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-prospeccao-por-sinais" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -147,7 +148,7 @@
         <a class="btn ghost" href="#kit">Download the kit</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Banner: Signal-Based Prospecting — reach out only when a company is ready to buy"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Signal-Based Prospecting — reach out only when a company is ready to buy"></figure>
   </div>
 </header>
 
@@ -160,7 +161,7 @@
   <span class="chip">The problem and the idea</span>
   <h2>Cold lists wear everyone out. A signal opens a conversation.</h2>
   <p class="sub">Traditional prospecting buys a list, sends the same message to everyone, and hopes for the best. Almost no one replies, the domain lands in spam, and the brand gets a reputation for being annoying.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Banner showing the flow labels: ICP, signal, decision-maker, cascade, message, and review" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Banner showing the flow labels: ICP, signal, decision-maker, cascade, message, and review" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🧊 The problem</h3><p>Cold lists without context, generic AI-written messages, dozens of tabs and tools, and emails that go straight to spam.</p></div>
     <div class="card"><h3>📡 The idea</h3><p>Prospect based on a signal: first find <em>who has a reason to talk now</em>, then find the right person and talk about that reason.</p></div>
@@ -236,7 +237,7 @@ kit/contexto/</pre></div>
   <div class="step"><div class="b">1</div><div>
     <h3>Download the kit and open Claude Code in the folder <span class="who">🧠 you</span></h3>
     <p>The kit becomes your prospecting project folder. Its <code>CLAUDE.md</code> file tells Claude Code how to behave (don’t spend credits without asking, run 10 rows first, never send anything).</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/prospeccao-por-sinais.git</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-prospeccao-por-sinais.git</span>
 <span class="k">cp -r</span> arckhe-prospeccao-por-sinais/kit ~/minha-prospeccao
 <span class="k">cd</span> ~/minha-prospeccao
 <span class="k">claude</span></pre>
@@ -393,14 +394,14 @@ spam rate below 0.3% (Gmail sender requirement)</pre>
 <section id="videos"><div class="wrap">
   <span class="chip">Videos</span>
   <h2>See the workflow explained</h2>
-  <div style="position:relative;aspect-ratio:16/9;max-width:860px;margin:18px auto 10px;border-radius:14px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube-nocookie.com/embed/mLXPnDLAcRI" title="Prospecçêo por sinais" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p style="text-align:center">The 7 steps in 2 min 48 s: from the ideal profile to sending, with Claude Code + Clay (in Portuguese).<br><a href="https://www.instagram.com/ARCKHÉ.tds/">Short version (reel) on Instagram and TikTok (in Portuguese): @ARCKHÉ.tds</a></p>
+  <div style="position:relative;aspect-ratio:16/9;max-width:860px;margin:18px auto 10px;border-radius:14px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube-nocookie.com/embed/mLXPnDLAcRI" title="Prospecçêo por sinais" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p style="text-align:center">The 7 steps in 2 min 48 s: from the ideal profile to sending, with Claude Code + Clay (in Portuguese).<br><a href="https://www.instagram.com/ARCKHÉ.tds/">Short version (reel) on Instagram and TikTok (in Portuguese): @ARCKHÉ.tds</a></p>
 </div></section>
 
 <footer>
   <div class="wrap">
     <div class="pill">Claude Code</div><div class="pill">Clay</div><div class="pill">CSV</div><div class="pill">LGPD</div>
     <p style="margin-top:18px">Signal-Based Prospecting · open and free kit ·
-      <a href="https://github.com/linnoff88-dev/prospeccao-por-sinais">linnoff88-dev/prospeccao-por-sinais</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-prospeccao-por-sinais">linnoff88-dev/prospeccao-por-sinais</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
