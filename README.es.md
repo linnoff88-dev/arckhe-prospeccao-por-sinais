@@ -1,6 +1,6 @@
 # 📡 Prospección por Señales
 
-[![Prospección por Señales](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/guia/es/)
+[![Prospección por Señales](https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/guia/)](https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

@@ -1,6 +1,6 @@
 # 📡 Signal-Based Prospecting
 
-[![Signal-Based Prospecting](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/guia/en/)
+[![Signal-Based Prospecting](https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/guia/)](https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
