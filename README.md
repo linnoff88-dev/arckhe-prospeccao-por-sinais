@@ -71,4 +71,4 @@ kit/
 
 ---
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-prospeccao-por-sinais/).
